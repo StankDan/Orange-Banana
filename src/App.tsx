@@ -9,6 +9,7 @@ const WhoWeWorkWithPage = lazy(() => import("./pages/WhoWeWorkWithPage"));
 const ApproachPage = lazy(() => import("./pages/ApproachPage"));
 const WhatWeDoPage = lazy(() => import("./pages/WhatWeDoPage"));
 const InsightsPage = lazy(() => import("./pages/InsightsPage"));
+const ContentGotCheapArticle = lazy(() => import("./pages/ContentGotCheapArticle"));
 const StrategicAdviceGapArticle = lazy(() => import("./pages/StrategicAdviceGapArticle"));
 const AonUsiArticle = lazy(() => import("./pages/AonUsiArticle"));
 const RenewalBookArticle = lazy(() => import("./pages/RenewalBookArticle"));
@@ -30,6 +31,7 @@ export default function App() {
           <Route path="approach" element={<ApproachPage />} />
           <Route path="what-we-do" element={<WhatWeDoPage />} />
           <Route path="insights" element={<InsightsPage />} />
+          <Route path="insights/content-got-cheap" element={<ContentGotCheapArticle />} />
           <Route path="insights/strategic-advice-gap" element={<StrategicAdviceGapArticle />} />
           <Route path="insights/aon-usi-middle-market" element={<AonUsiArticle />} />
           <Route path="insights/renewal-book-2027" element={<RenewalBookArticle />} />

@@ -22,7 +22,12 @@ export async function render(url: string): Promise<PrerenderedPage> {
       </HeadCollectorContext.Provider>
     </StrictMode>,
     // React would otherwise log the error and ship the page half empty; fail the build instead.
-    { onError: (error) => void errors.push(error) },
+    {
+      onError: (error) => void errors.push(error),
+      // React moves a page bigger than this (default ~12.8 KB) into a hidden <div> that only a
+      // script puts in place, so crawlers without JavaScript would see an empty <main>.
+      progressiveChunkSize: Infinity,
+    },
   );
   if (errors.length) throw errors[0];
   const html = await new Response(prelude).text();

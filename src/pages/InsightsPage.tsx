@@ -25,6 +25,7 @@ export default function InsightsPage() {
           mainEntity: {
             "@type": "ItemList",
             itemListElement: [
+              "content-got-cheap",
               "strategic-advice-gap",
               "aon-usi-middle-market",
               "renewal-book-2027",
@@ -62,9 +63,8 @@ export default function InsightsPage() {
       <section className="py-12 sm:py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
           {/* FEATURED / MOST RECENT ARTICLE CARD */}
-          {/* FEATURED / MOST RECENT ARTICLE CARD */}
           <Link
-            to="/insights/strategic-advice-gap"
+            to="/insights/content-got-cheap"
             className="block axios-card axios-card-orange bg-white border border-slate-300 rounded-2xl p-6 sm:p-10 cursor-pointer shadow-sm hover:shadow-md transition-all group"
           >
             <div className="space-y-4">
@@ -72,9 +72,27 @@ export default function InsightsPage() {
                 <span className="px-2.5 py-1 bg-brand-dark text-white rounded font-bold uppercase tracking-wider text-[10px]">
                   Latest Article
                 </span>{" "}
-                <span>10 September 2026</span> <span>·</span> <span>7 min read</span>
+                <span>15 November 2026</span> <span>·</span> <span>14 min read</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-brand-dark group-hover:text-brand-orange transition-colors leading-tight">
+                Content got cheap. Then placement got cheap. What's left is the decision.
+              </h2>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-3xl">
+                AI made writing, paperwork and placement cheap for every agency at once. What hasn't gotten
+                cheaper is deciding what your firm actually stands for.
+              </p>
+              <div className="pt-2 flex items-center text-brand-orange font-bold text-sm">Read article →</div>
+            </div>
+          </Link>
+          <Link
+            to="/insights/strategic-advice-gap"
+            className="block axios-card bg-white border border-slate-300 rounded-2xl p-6 sm:p-8 cursor-pointer shadow-sm hover:shadow-md transition-all group"
+          >
+            <div className="space-y-4">
+              <div className="flex items-center gap-3 text-xs font-mono text-slate-500">
+                <span>10 September 2026</span> <span>·</span> <span>7 min read</span>
+              </div>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-brand-dark group-hover:text-brand-orange transition-colors leading-tight">
                 Your clients say you don't do strategic work. You probably do.
               </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-3xl">

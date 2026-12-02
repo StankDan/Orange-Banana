@@ -350,6 +350,20 @@ export default function HomePage() {
           {/* ARTICLES LIST */}
           <div className="grid grid-cols-1 gap-6 max-w-4xl">
             <Link
+              to="/insights/content-got-cheap"
+              className="block axios-card axios-card-orange bg-white border border-slate-300 rounded-2xl p-6 sm:p-8 cursor-pointer shadow-sm hover:shadow-md transition-all group"
+            >
+              <div className="space-y-3">
+                <h3 className="text-xl sm:text-2xl font-extrabold text-brand-dark group-hover:text-brand-orange transition-colors leading-tight">
+                  Content got cheap. Then placement got cheap. What's left is the decision.
+                </h3>
+                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                  AI made writing, paperwork and placement cheap for every agency at once. What hasn't gotten
+                  cheaper is deciding what your firm actually stands for.
+                </p>
+              </div>
+            </Link>
+            <Link
               to="/insights/aon-usi-middle-market"
               className="block axios-card axios-card-orange bg-white border border-slate-300 rounded-2xl p-6 sm:p-8 cursor-pointer shadow-sm hover:shadow-md transition-all group"
             >

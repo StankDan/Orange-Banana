@@ -60,6 +60,10 @@ for (const path of paths) {
   if (head.path !== path) {
     throw new Error(`prerender: ${path} rendered as ${head.path ?? "a page without <PageMeta>"}`);
   }
+  // A suspended page ships its text in a hidden <div> that only JavaScript reveals.
+  if (html.includes('<div hidden id="S:')) {
+    throw new Error(`prerender: ${path} rendered behind a Suspense fallback`);
+  }
   const page = replaceOnce(
     withHead(template, head),
     '<div id="root"></div>',

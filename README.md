@@ -46,10 +46,8 @@ Hosted on Netlify, which builds with `npm run build` and publishes `build/` (set
 Netlify serves `/approach` from `build/approach.html`, and any unknown URL gets `build/404.html` with a 404 status.
 `.nvmrc` pins Node 22, which Vite needs.
 
-## Going live (the site is pre-launch: hidden from search engines and AI crawlers)
+## Search engines and AI crawlers
 
-1. `index.html`: delete `<meta name="robots" content="noindex, nofollow" />`.
-2. `public/_headers`: delete the `X-Robots-Tag` block.
-3. `public/robots.txt`: remove the AI crawler `Disallow: /` group (or switch it to `Allow: /`),
-   and add `Sitemap: https://orangebanana.co/sitemap.xml` at the end.
-4. After the deploy, submit the sitemap in Google Search Console and Bing Webmaster Tools.
+The site is open to all search engines and AI crawlers: `public/robots.txt` allows everyone and points to the sitemap.
+Only `404.html` carries `noindex` (added in `scripts/prerender.mjs`).
+After a deploy, submit `https://orangebanana.co/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
